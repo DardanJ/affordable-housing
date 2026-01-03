@@ -1,0 +1,35 @@
+# Build output
+bin/
+obj/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# User-specific files
+*.user
+*.suo
+*.rsuser
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# SQLite / local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ASP.NET runtime secrets
+appsettings.Development.json
+
+# Coverage / test artifacts
+TestResults/
+coverage/
